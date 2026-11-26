@@ -101,7 +101,7 @@ function renderStatus() {
   if (PREVIEW) text = '🔧 Vorschaumodus – alle Türchen sind freigeschaltet';
   else if (now < first) {
     const days = Math.ceil((first - now) / 86_400_000);
-    text = days === 1 ? 'Morgen geht’s los! ✨' : `Noch ${days} Tage bis zum ersten Türchen ✨`;
+    text = days === 1 ? 'Morgen geht’s los! ✨' : `Noch ${days} Tage bis zum ersten Türchen`;
   } else if (opened >= 24) text = 'Alle 24 Türchen geöffnet – Frohe Weihnachten! 🎄';
   else text = `${opened} von 24 Türchen geöffnet`;
   statusEl.textContent = text;
