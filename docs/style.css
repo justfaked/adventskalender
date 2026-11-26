@@ -501,6 +501,30 @@ dialog::backdrop {
   white-space: pre-line;
 }
 
+.content-love {
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgb(158 42 43 / 0.2);
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--red);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.content-love::before {
+  content: '♥ ';
+  font-style: normal;
+}
+
+.content-love:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
 .content-figure {
   margin: 0 0 18px;
 }

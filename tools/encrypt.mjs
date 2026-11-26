@@ -83,8 +83,9 @@ for (const door of config.doors) {
     text: door.text,
     images,
     link: door.link,
+    love: (door.liebe ?? config.liebe?.[day])?.trim() || undefined,
   };
-  if (!payload.text && !images.length && !payload.title) warnings.push(`Türchen ${day}: hat keinen Inhalt.`);
+  if (!payload.text && !images.length && !payload.title && !payload.love) warnings.push(`Türchen ${day}: hat keinen Inhalt.`);
 
   const encrypted = await encryptDoor(payload, answers.map(String), iterations);
 

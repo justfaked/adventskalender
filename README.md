@@ -24,7 +24,8 @@ npm run serve            # http://localhost:8080/?preview  (preview skips the da
 
 Door fields: `day` (1–24), `question`, `answers` (list), optional `hint` (shown after 2 wrong tries),
 `title`, `text` (line breaks are kept), `images` (`"bilder/x.jpg"` or `{ "file": ..., "caption": ... }`),
-`link` (`{ "url": ..., "label": ... }`). Days you haven't filled show "Hinter diesem Türchen ist noch nichts versteckt".
+`link` (`{ "url": ..., "label": ... }`), `liebe` (a short love note shown at the end, encrypted too).
+The top-level `"liebe"` map holds one note per day (`"1"`–`"24"`); a door's own `liebe` field overrides it. Days you haven't filled show "Hinter diesem Türchen ist noch nichts versteckt".
 
 Run `npm run encrypt` again after every change, then commit `docs/doors.enc.json`.
 

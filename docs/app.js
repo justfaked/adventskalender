@@ -217,6 +217,7 @@ function showContent(day, payload, fresh) {
     );
   }
   if (payload.text) parts.push(h('p', { class: 'content-text', text: payload.text }));
+  if (payload.love) parts.push(h('p', { class: 'content-love', text: payload.love }));
   if (payload.link?.url) {
     parts.push(
       h('p', { class: 'content-link' }, [

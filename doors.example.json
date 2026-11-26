@@ -3,6 +3,34 @@
   "subtitle": "Für dich – 24 kleine Überraschungen",
   "year": 2026,
 
+  "_liebe": "Eine kleine Liebesbekundung pro Tag – erscheint verschlüsselt am Ende des jeweiligen Türchens. Ein Türchen kann sie mit eigenem \"liebe\"-Feld überschreiben.",
+  "liebe": {
+    "1": "Deine kleine Liebesbekundung für den 1. Dezember.",
+    "2": "Deine kleine Liebesbekundung für den 2. Dezember.",
+    "3": "Deine kleine Liebesbekundung für den 3. Dezember.",
+    "4": "Deine kleine Liebesbekundung für den 4. Dezember.",
+    "5": "Deine kleine Liebesbekundung für den 5. Dezember.",
+    "6": "Deine kleine Liebesbekundung für den 6. Dezember.",
+    "7": "Deine kleine Liebesbekundung für den 7. Dezember.",
+    "8": "Deine kleine Liebesbekundung für den 8. Dezember.",
+    "9": "Deine kleine Liebesbekundung für den 9. Dezember.",
+    "10": "Deine kleine Liebesbekundung für den 10. Dezember.",
+    "11": "Deine kleine Liebesbekundung für den 11. Dezember.",
+    "12": "Deine kleine Liebesbekundung für den 12. Dezember.",
+    "13": "Deine kleine Liebesbekundung für den 13. Dezember.",
+    "14": "Deine kleine Liebesbekundung für den 14. Dezember.",
+    "15": "Deine kleine Liebesbekundung für den 15. Dezember.",
+    "16": "Deine kleine Liebesbekundung für den 16. Dezember.",
+    "17": "Deine kleine Liebesbekundung für den 17. Dezember.",
+    "18": "Deine kleine Liebesbekundung für den 18. Dezember.",
+    "19": "Deine kleine Liebesbekundung für den 19. Dezember.",
+    "20": "Deine kleine Liebesbekundung für den 20. Dezember.",
+    "21": "Deine kleine Liebesbekundung für den 21. Dezember.",
+    "22": "Deine kleine Liebesbekundung für den 22. Dezember.",
+    "23": "Deine kleine Liebesbekundung für den 23. Dezember.",
+    "24": "Deine kleine Liebesbekundung für den 24. Dezember."
+  },
+
   "doors": [
     {
       "day": 1,
