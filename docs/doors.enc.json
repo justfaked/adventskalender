@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "title": "Unser Adventskalender",
+  "subtitle": "Für dich – 24 kleine Überraschungen",
+  "year": 2026,
+  "doors": [
+    {
+      "day": 1,
+      "question": "Welche Farbe hatte mein Pullover, als wir uns kennengelernt haben?",
+      "hint": "Wie das Meer an einem trüben Tag …",
+      "salt": "igGcrKVed2PWtSI4vxbvUQ==",
+      "iterations": 300000,
+      "keys": [
+        {
+          "iv": "jhJCWkaPS/CkC3be",
+          "ct": "NMLsIzSkdKuAm3HeQqlg+gqfPxLJfUFLnxJ2WQSsiegE18ZP2H0YLFcFsNSCkqa8"
+        },
+        {
+          "iv": "X6mELLyVy/1DNfHA",
+          "ct": "hygc6NvWnYKMlCIcWvU0N1cNCMaIyEw+1ZP7/3Tm992HyZplFr/x9z74191KWHFy"
+        },
+        {
+          "iv": "gnYvCmtiilMX8hNU",
+          "ct": "hzYBHJq/qdg3kk9R5LgZVUMyI9imkBp5Y2PcXsAZ5Cif1hux+lYtn1cCEmjdRA6+"
+        }
+      ],
+      "iv": "6MgeOFQxqs3bJwpz",
+      "ct": "05h0pyps08SwWUSEzyZDf9wJEAn68zRQLzQ3Vut3CMgjgtfxRt0IAdHFkMrRursdB4DmNZ94pq1V+8m6JdCtP/tpeKMy6J3GJwIQGCRFbVyDIWI3EqBvfrJPBq9fXuaBZOVU+P5G3T+Yr8yJD36dg8fVve394sA90bD4XoG7I+gta+rsBXxsPa64vZ8kKRWfh+0I9E3LLlmDHVwCiyhByRYMxQko7auUsMkvlt+zp8K7mej6s5ZkVjYx8c+frvDYnjmGAK50hk5pP3V6Q9PLJbaR5fbQMjc="
+    },
+    {
+      "day": 2,
+      "question": "In welcher Stadt war unser erster gemeinsamer Urlaub?",
+      "salt": "vR6S1zzntc8CztwU7356Aw==",
+      "iterations": 300000,
+      "keys": [
+        {
+          "iv": "80F6PCbwl7jcrvpL",
+          "ct": "FnE+XAJw/ZdgQndceJ3lIkbaYVi+MmjLb4IQxat72QIdxsVdl19iMa3OicnEbk2m"
+        }
+      ],
+      "iv": "feY7nl0FC4nPTPn2",
+      "ct": "kqjK1ILhJl7Mr/N661nPF2lvEin4n87hEJrXfAqccaKHxBvlWd9igL4S9OGcAUpCL9R8Z5zwDh0cqxmShL1+M2Y7G0JcXKQGdyc+mVszxlC0U8TU4v2StiMRcjDAXkjBFO6M4EVGvlO3Ccx46riKicbdvpiyVPjMZSCcZTfihgmWXw+T32vSB/yKHgnR4fcmQwOMsH4weL8cOSEd1YevNwvZ3UXKvo0fqj2XrxXpQCKq+2lAsh+l1arFdwLtzf9VAaG/8qppKIFx6TSWNMFK4pJBs9vcqvGGJ6cAfApFVbbJNpJfa+oqzBMXqBbyfDUu5tQDvfYl8PoYmxLEznqDRsfun4eiGMHvqsZyqbAbvU0RZ41AF9O7Il2uDGBn7ClnZakp4HhgH8oK4MBeR3Modu1/Q04jNds5Dn5FGwsJlFrYkhkAD+tI8/6X6LKR/v2eqU0R1pO4jddvCo/GwOI591i+pMYV7H1wSfjXmmQL8mF+iSQ19xBeqIYiGfZpIzBKTrmMr4+5Vkgnw/JANCy9bYqXbkinXyTK3q1Kki/59GUbgu2lSrhNKrlAwhlGzc8lqOHxL01viiOZ7z+oHbJTh/TVaKZSsaMUC8Zi7O9Dpaxk1Bpt4Z0Yt3+ZaxuvKQ4as2fLZy+26RtMezoY0Zs3a2TYFPofZYwyYDVWfj6yv+goHD9HyeSGrD2bnhUVtcrXl6vh1E4mOpAX3W9Vhdrkjc3vY01rq6UWrPWq6AyBXbcUqNgHT6B1M94eu5TaFvKYN8jMk/3VLkp57HFPcpVwk1Rx9C6Ss+FZVZlGGc33xqwvF+fPmjyAPwMtDdTcOGfRwGLqoTQbADHKxbRCdY9Q3BvcjvtfR7o+PtQmBZ52JfpkFcgZTuz8mdk17t+ZfqaJ5lIUx0Y4tFF3ejOjd/8syjR3oIzTTyhaJIbOkqOU7oUNaiu9WqkCn2s+rMm8EJW42IgUPjtXoU8/PZD+yezN"
+    },
+    {
+      "day": 6,
+      "question": "Wie heißt das Lied, das bei unserem ersten Tanz lief?",
+      "hint": "Ein Rotschopf aus England hat es gesungen.",
+      "salt": "1xo1uJc1H+pQ5g6FspZzJg==",
+      "iterations": 300000,
+      "keys": [
+        {
+          "iv": "qv829toO1LbH74Ps",
+          "ct": "QeNVNxFUG5Eh/85abNkhI1LKH5D1FX5R+BlYnFNhlJfMHhBiiyJomIFlIGxWbbav"
+        },
+        {
+          "iv": "Ypio0tlQty9eaYUV",
+          "ct": "GmFriSi6odo/CFRAaa2Q9VYGbV5mxdQqVrhyaKjcsYS1OWY9/J2zUiGfq2nGQuzv"
+        }
+      ],
+      "iv": "9UnkSGU0NbR2OrZ0",
+      "ct": "VMTZ3nNpPraLTaK/cX7ZEW/S8aSIyuuGIDGbgDRxEwIkrFUQqdFnjcRxf1/+nhX4KXeVFjwkTIaK2Cz+J2Dv5geMZoJ7Ino4XIdDK71Ajl82DeJL3BHetx24VLq2lBGGbLXhmBTolJPLihFbGvh1Pg7CJCn8d5prWXuvWAb2yevovXm1e2hGLq1RpXiHsXQ4DkmOCk9oui24gZxa1EYjsXPHy8xXFxCYcdqSqQwSpP01Gn8ughQ7giLgbbMUqBrRNFXH7SPJ5VYhzpdUfIamw4P8k7gz9Gs="
+    }
+  ]
+}

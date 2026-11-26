@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0e1828" />
+    <title>Adventskalender</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <header class="header">
+      <p class="eyebrow">✦ Advent ✦</p>
+      <h1 id="title">Adventskalender</h1>
+      <p id="subtitle" class="subtitle"></p>
+      <p id="status" class="status" aria-live="polite"></p>
+    </header>
+
+    <main>
+      <div id="board" class="board" aria-label="Türchen"></div>
+    </main>
+
+    <footer class="footer">Mit Liebe gemacht ♥</footer>
+
+    <dialog id="dialog" aria-labelledby="dialog-day">
+      <div class="dialog-inner">
+        <button type="button" class="dialog-close" aria-label="Schließen">×</button>
+        <p id="dialog-day" class="dialog-day"></p>
+        <div id="dialog-body"></div>
+      </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

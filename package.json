@@ -1,0 +1,9 @@
+{
+  "name": "adventskalender",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "encrypt": "node tools/encrypt.mjs",
+    "serve": "node tools/serve.mjs"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Unser Adventskalender",
+  "subtitle": "Für dich – 24 kleine Überraschungen",
+  "year": 2026,
+
+  "doors": [
+    {
+      "day": 1,
+      "question": "Welche Farbe hatte mein Pullover, als wir uns kennengelernt haben?",
+      "answers": ["blau", "dunkelblau", "navy"],
+      "hint": "Wie das Meer an einem trüben Tag …",
+      "title": "Das erste Türchen",
+      "text": "Das erste Türchen – schon geschafft!\nDu hast die Frage gleich gerafft.\nAb heut bis Weihnacht, jeden Tag,\nerfährst du, wie sehr ich dich mag."
+    },
+    {
+      "day": 2,
+      "question": "In welcher Stadt war unser erster gemeinsamer Urlaub?",
+      "answers": ["Wien"],
+      "title": "Weißt du noch?",
+      "text": "Ein Foto von damals – ich schau es mir immer noch gern an.",
+      "images": [{ "file": "bilder/beispiel.svg", "caption": "Wien, Sommer 2024" }]
+    },
+    {
+      "day": 6,
+      "question": "Wie heißt das Lied, das bei unserem ersten Tanz lief?",
+      "answers": ["Perfect", "Perfect von Ed Sheeran"],
+      "hint": "Ein Rotschopf aus England hat es gesungen.",
+      "title": "Nikolaus 🎅",
+      "text": "Für heute: ein Gutschein für einen Abend nur für uns zwei.",
+      "link": { "url": "https://www.youtube.com/watch?v=2Vv-BfVoq4g", "label": "Unser Lied anhören" }
+    }
+  ]
+}
